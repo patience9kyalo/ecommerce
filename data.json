@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Sneakers",
+    "price": 85.00,
+    "category": "Footwear",
+    "image": "https://www.campusshoes.com/cdn/shop/files/LEVEL_LEVEL_WHT-L.GRY_07_831c7a2c-ff1b-4011-9268-b11f984219c6.webp?v=1757580207",
+    "description": "Durable and comfortable classic sneakers."
+  },
+  {
+    "id": 2,
+    "name": "Minimalist Backpack",
+    "price": 50.00,
+    "category": "Accessories",
+    "image": "https://m.media-amazon.com/images/I/61SvzX1ckpL._AC_UY1000_.jpg",
+    "description": "A sleek and practical backpack for everyday use."
+  },
+  {
+    "id": 3,
+    "name": "Vintage Watch",
+    "price": 120.00,
+    "category": "Accessories",
+    "image": "https://images.squarespace-cdn.com/content/v1/5b213f95506fbec9b54e014c/611c3600-8503-44e8-bff1-ccc9a23da9ea/Vulcain+Cricket+ref+303001+18K+Gold.jpg",
+    "description": "Elegant timepiece with a leather strap."
+  }
+]
